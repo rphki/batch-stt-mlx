@@ -1,5 +1,10 @@
 # batch-stt-mlx
 
+> [!WARNING]
+> **This repository is obsolete.** Development continues in **[rphki/batch-stt](https://github.com/rphki/batch-stt)**, the new version of BatchSTT.
+>
+> This old version is kept for reference only and is no longer maintained. Please download the new app from the [batch-stt releases page](https://github.com/rphki/batch-stt/releases). It needs an Apple Silicon Mac with macOS 26.2 or later; Windows and Linux builds are experimental.
+
 **Batch transcription** of dictation archives on **Apple Silicon** using [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper).
 
 Built for folders with of MP3, AAC, WAV, 3GA, ... voice recordings from **digital voice recorders** or **phones**: run it overnight, get `.json` + `.txt` next to each audio file. 
