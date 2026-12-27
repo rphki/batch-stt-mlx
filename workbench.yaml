@@ -1,0 +1,9 @@
+# How the maintainer's project dashboard shows this repository: IDE, start command, port, version.
+# The app does not use this file. Nothing secret belongs here.
+
+ide: pycharm
+projects:
+  - name: Batch STT MLX
+    page: desktop-apps
+    command: .venv/bin/briefcase dev
+    commandPath: gui
