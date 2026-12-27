@@ -7,3 +7,9 @@ projects:
     page: desktop-apps
     command: .venv/bin/briefcase dev
     commandPath: gui
+
+# Files outside Git that the dashboard backs up. Only their names appear here.
+files:
+  - path: batch-stt.toml
+    why: Settings
+    example: batch-stt.example.toml
